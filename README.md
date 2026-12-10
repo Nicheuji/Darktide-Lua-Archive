@@ -9,14 +9,14 @@ An independently extracted, locally maintained archive of Lua files from **Warha
 | Field | Value |
 |---|---:|
 | Snapshot date | 2026-12-10 |
+| Game build | **1.14.2** (reported by the maintainer; not independently verified from the ZIP metadata) |
 | Files | 11,266 |
 | File type | `.lua` only |
 | Extracted size | 197,666,806 bytes (about 188.5 MiB) |
 | Top-level directories | `content/`, `core/`, `dialogues/`, `scripts/` |
-| Game build | Not recorded in the supplied archive |
 | Extraction-tool version | Not recorded in the supplied archive |
 
-The file-level SHA-256 values and byte sizes are recorded in [`docs/manifest.csv`](docs/manifest.csv). Directory notes are in [`docs/STRUCTURE.md`](docs/STRUCTURE.md).
+The file-level SHA-256 values and byte sizes are recorded in [`docs/manifest.csv`](docs/manifest.csv). Directory notes are in [`docs/STRUCTURE.md`](docs/STRUCTURE.md). The snapshot record is in [`docs/SNAPSHOT.md`](docs/SNAPSHOT.md).
 
 ## Repository layout
 
@@ -36,7 +36,9 @@ The original paths are preserved. Files have not been renamed or reorganized int
 
 ## Extraction provenance
 
-This snapshot was generated independently by the repository maintainer from their own local Darktide installation, using a separately maintained extraction utility. The archive supplied for this snapshot contained 11,266 Lua files under the four directories listed above.
+This snapshot was generated independently by the repository maintainer from their own local Darktide installation, using a separately maintained extraction utility. The maintainer reports that the source installation was running game build **1.14.2** at the time of extraction. The build identifier is not embedded in the supplied ZIP metadata, so this version is recorded as maintainer-reported rather than independently verified by the archive.
+
+The archive supplied for this snapshot contained 11,266 Lua files under the four directories listed above.
 
 No extracted files were taken from [Aussiemon's Darktide-Source-Code repository](https://github.com/Aussiemon/Darktide-Source-Code). That project was consulted as a community reference for the general idea of making extracted game-code files navigable. This repository has its own name, documentation, provenance record, manifest and maintenance approach. It is not affiliated with or endorsed by Aussiemon or Fatshark.
 

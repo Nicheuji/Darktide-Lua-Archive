@@ -1,0 +1,12 @@
+# Local/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary extraction artifacts
+*.tmp
+*.partial
+*.log

@@ -1,0 +1,18 @@
+{
+  "project": "Darktide Lua Archive",
+  "snapshot_date": "2026-12-10",
+  "game_build": null,
+  "extractor_version": null,
+  "file_count": 11266,
+  "file_type_counts": {
+    ".lua": 11266
+  },
+  "total_bytes": 197666806,
+  "top_level_file_counts": {
+    "content": 1503,
+    "core": 6,
+    "dialogues": 4361,
+    "scripts": 5396
+  },
+  "manifest": "docs/manifest.csv"
+}

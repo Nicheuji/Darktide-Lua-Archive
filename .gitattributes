@@ -1,0 +1,5 @@
+# Preserve extracted Lua bytes as-is; do not normalize line endings.
+*.lua -text
+*.md text eol=lf
+*.csv text eol=lf
+*.json text eol=lf
